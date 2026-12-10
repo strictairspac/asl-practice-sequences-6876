@@ -1,0 +1,19 @@
+{
+  "session": "evening-class",
+  "rooms": [
+    {
+      "room": "旧版教室",
+      "version": "old",
+      "issued": 2000,
+      "pending_final": false,
+      "receipts": {"1": "withdrawn"}
+    },
+    {
+      "room": "新版教室",
+      "version": "new",
+      "issued": 2001,
+      "pending_final": true,
+      "receipts": {"1": "withdrawn"}
+    }
+  ]
+}
