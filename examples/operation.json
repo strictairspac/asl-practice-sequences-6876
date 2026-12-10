@@ -1,0 +1,12 @@
+{
+  "command": "record_assessment",
+  "expected_generation": 1,
+  "payload": {
+    "learner": "learner-7",
+    "version": 1,
+    "exercise": "ASL-01",
+    "exercise_version": 1,
+    "assessment": "class-53",
+    "score": 92
+  }
+}
